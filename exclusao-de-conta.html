@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25231F">
+  <meta name="description" content="Saiba como solicitar a exclusão da sua conta Albu e quais dados são removidos. / Learn how to delete your Albu account and what data is removed.">
+  <title>Exclusão de Conta / Account Deletion | Albu</title>
+  <style>
+    :root {
+      --cream: #F3EEE3;
+      --paper: #FBF8F1;
+      --charcoal: #25231F;
+      --muted: #716D65;
+      --terracotta: #D66B42;
+      --wine: #A43F42;
+      --mustard: #D8B979;
+      --line: #E5DED1;
+      --shadow: 0 18px 55px rgba(37, 35, 31, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--charcoal);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    .topbar {
+      background: var(--charcoal);
+      color: var(--cream);
+      border-bottom: 3px solid var(--terracotta);
+    }
+    .topbar-inner {
+      width: min(1080px, calc(100% - 40px));
+      min-height: 76px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -.07em;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border: 2px solid var(--mustard);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    .brand-mark::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--terracotta);
+    }
+    .top-label {
+      color: #D8D0C2;
+      font-size: .78rem;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    main {
+      width: min(820px, calc(100% - 40px));
+      margin: 64px auto 80px;
+    }
+    .intro { margin-bottom: 30px; }
+    .eyebrow {
+      color: var(--wine);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+    h1 {
+      margin: 0;
+      max-width: 700px;
+      font-size: clamp(2.2rem, 6vw, 3.7rem);
+      line-height: 1.06;
+      letter-spacing: -.065em;
+      font-weight: 800;
+    }
+    .intro-copy {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin: 20px 0 0;
+    }
+    .updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: .86rem;
+    }
+    .updated::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mustard);
+    }
+
+    .language-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px;
+      color: var(--wine);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .language-heading::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+    }
+    .english-card { margin-top: 28px; }
+    .content-card {
+      background: var(--paper);
+      border: 1px solid rgba(37, 35, 31, .07);
+      border-radius: 22px;
+      padding: clamp(24px, 5vw, 48px);
+      box-shadow: var(--shadow);
+    }
+    section + section {
+      border-top: 1px solid var(--line);
+      margin-top: 34px;
+      padding-top: 32px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      letter-spacing: -.035em;
+    }
+    p { margin: 0 0 14px; }
+    p:last-child { margin-bottom: 0; }
+    .muted { color: var(--muted); }
+
+    .method {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 16px;
+      padding: 20px 0;
+    }
+    .method + .method { border-top: 1px solid var(--line); }
+    .number {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #F1E4D9;
+      color: var(--wine);
+      font-weight: 800;
+    }
+    h3 {
+      margin: 2px 0 8px;
+      font-size: 1.02rem;
+      letter-spacing: -.02em;
+    }
+    ol, ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+    }
+    li { padding-left: 4px; margin: 5px 0; }
+    .email-link {
+      color: var(--wine);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+    .note {
+      margin-top: 14px;
+      padding: 15px 17px;
+      border-left: 3px solid var(--mustard);
+      border-radius: 0 10px 10px 0;
+      background: #F5F0E5;
+      color: #5F594F;
+      font-size: .93rem;
+    }
+    .data-list {
+      list-style: none;
+      padding: 0;
+    }
+    .data-list li {
+      position: relative;
+      padding-left: 27px;
+      margin: 10px 0;
+    }
+    .data-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--terracotta);
+      font-weight: 900;
+    }
+    .retention-list li::before { content: "•"; color: var(--wine); }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px;
+      margin-top: 16px;
+      background: var(--charcoal);
+      color: var(--cream);
+      border-radius: 14px;
+    }
+    .contact p { color: #D8D0C2; font-size: .9rem; margin: 3px 0 0; }
+    .contact a {
+      display: inline-block;
+      background: var(--terracotta);
+      color: white;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .contact a:hover { background: var(--wine); transform: translateY(-1px); }
+
+    footer {
+      width: min(820px, calc(100% - 40px));
+      margin: -42px auto 36px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .82rem;
+    }
+    @media (max-width: 560px) {
+      .topbar-inner { min-height: 66px; }
+      .top-label { font-size: .65rem; }
+      main { margin-top: 42px; }
+      .content-card { border-radius: 16px; }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" aria-label="Albu — página inicial">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>albu.</span>
+      </a>
+      <span class="top-label">Central de privacidade</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p class="eyebrow">Privacidade e controle</p>
+      <h1>Exclusão de conta</h1>
+      <p class="intro-copy">
+        Você pode solicitar a exclusão da sua conta Albu e dos dados pessoais associados.
+        Nesta página, explicamos como fazer isso e quais informações são removidas ou
+        podem ser mantidas por um período adicional.
+      </p>
+      <span class="updated">Última atualização: 21 de dezembro de 2026</span>
+    </div>
+
+    <article class="content-card">
+      <section aria-labelledby="solicitar">
+        <h2 id="solicitar">Como solicitar a exclusão</h2>
+        <p>Você pode excluir sua conta de duas maneiras:</p>
+
+        <div class="method">
+          <span class="number" aria-hidden="true">1</span>
+          <div>
+            <h3>Pelo próprio aplicativo <span class="muted">(recomendado)</span></h3>
+            <ol>
+              <li>Abra o Albu e faça login.</li>
+              <li>Acesse <strong>Configurações → Excluir minha conta</strong>.</li>
+              <li>Leia as informações apresentadas e confirme a exclusão.</li>
+            </ol>
+            <div class="note">
+              Após a confirmação, a exclusão é processada imediatamente e o aplicativo
+              encerra sua sessão automaticamente.
+            </div>
+          </div>
+        </div>
+
+        <div class="method">
+          <span class="number" aria-hidden="true">2</span>
+          <div>
+            <h3>Por e-mail <span class="muted">(se não tiver acesso ao aplicativo)</span></h3>
+            <p>
+              Envie uma mensagem para
+              <a class="email-link" href="mailto:albu.contatoalbu@gmail.com?subject=Exclus%C3%A3o%20de%20conta">albu.contatoalbu@gmail.com</a>,
+              com o assunto <strong>“Exclusão de conta”</strong>. Informe o endereço de
+              e-mail utilizado no cadastro para que possamos localizar sua conta.
+            </p>
+            <p class="muted">A solicitação será processada em até 30 dias úteis.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="excluidos">
+        <h2 id="excluidos">Quais dados são excluídos</h2>
+        <p>Quando a conta é excluída, os seguintes dados são permanentemente removidos dos nossos sistemas ativos:</p>
+        <ul class="data-list">
+          <li>Endereço de e-mail e identificador único da conta.</li>
+          <li>Histórico de álbuns recomendados.</li>
+          <li>Lista de álbuns favoritos.</li>
+          <li>Informações do plano (Free, Mixtape ou Discography).</li>
+          <li>Preferências e filtros musicais salvos.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="retidos">
+        <h2 id="retidos">Dados que podem ser mantidos</h2>
+        <p>Determinadas informações podem ser retidas por um período adicional quando necessário para cumprir obrigações legais:</p>
+        <ul class="data-list retention-list">
+          <li>
+            <strong>Backups:</strong> os dados podem permanecer em cópias de segurança
+            por até <strong>180 dias</strong>. Após esse período, serão eliminados
+            permanentemente conforme o ciclo de retenção dos backups.
+          </li>
+          <li>
+            <strong>Dados de transações:</strong> quando os pagamentos forem implementados,
+            informações fiscais poderão ser retidas por até <strong>5 anos</strong>,
+            conforme as exigências legais aplicáveis.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="terceiros">
+        <h2 id="terceiros">Dados de terceiros e pagamentos</h2>
+        <p>
+          O Albu não armazena dados completos de cartão de crédito. Quando os pagamentos
+          forem implementados, as transações serão processadas pela Google Play, de acordo
+          com os termos e as políticas aplicáveis da plataforma.
+        </p>
+      </section>
+
+      <section aria-labelledby="contato">
+        <h2 id="contato">Precisa de ajuda?</h2>
+        <p>
+          Se tiver dúvidas sobre a exclusão da conta ou o tratamento dos seus dados,
+          entre em contato com nossa equipe.
+        </p>
+        <div class="contact">
+          <div>
+            <strong>Fale com o Albu</strong>
+            <p>Para dúvidas sobre privacidade e exclusão de dados, entre em contato pelo e-mail albu.contatoalbu@gmail.com.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <article class="content-card english-card" lang="en" aria-label="Account deletion instructions in English">
+      <p class="language-heading">English version</p>
+
+      <section aria-labelledby="en-how-to-delete">
+        <h2 id="en-how-to-delete">How to request account deletion</h2>
+        <p>You can delete your account in either of the following two ways:</p>
+
+        <div class="method">
+          <span class="number" aria-hidden="true">1</span>
+          <div>
+            <h3>Through the app <span class="muted">(recommended)</span></h3>
+            <ol>
+              <li>Open Albu and sign in.</li>
+              <li>Go to <strong>Settings → Delete my account</strong>.</li>
+              <li>Read the information provided and confirm the deletion.</li>
+            </ol>
+            <div class="note">
+              Once you confirm, the deletion is processed immediately and the app
+              automatically signs you out.
+            </div>
+          </div>
+        </div>
+
+        <div class="method">
+          <span class="number" aria-hidden="true">2</span>
+          <div>
+            <h3>By email <span class="muted">(if you cannot access the app)</span></h3>
+            <p>
+              Send an email to
+              <a class="email-link" href="mailto:albu.contatoalbu@gmail.com?subject=Account%20deletion">albu.contatoalbu@gmail.com</a>,
+              with the subject line <strong>“Account deletion”</strong>. Include the
+              email address used to register so we can locate your account.
+            </p>
+            <p class="muted">Your request will be processed within up to 30 business days.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="en-deleted-data">
+        <h2 id="en-deleted-data">What data is deleted</h2>
+        <p>When your account is deleted, the following data is permanently removed from our active systems:</p>
+        <ul class="data-list">
+          <li>Your email address and unique account identifier.</li>
+          <li>Your recommended album history.</li>
+          <li>Your list of favorite albums.</li>
+          <li>Your plan information (Free, Mixtape, or Discography).</li>
+          <li>Your saved music preferences and filters.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="en-retained-data">
+        <h2 id="en-retained-data">Data that may be retained</h2>
+        <p>Certain information may be retained for an additional period when necessary to comply with legal obligations:</p>
+        <ul class="data-list retention-list">
+          <li>
+            <strong>Backups:</strong> data may remain in backup copies for up to
+            <strong>180 days</strong>. After this period, it will be permanently
+            deleted according to the backup retention cycle.
+          </li>
+          <li>
+            <strong>Transaction data:</strong> once payments are implemented,
+            tax-related information may be retained for up to <strong>5 years</strong>,
+            as required by applicable law.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="en-third-parties">
+        <h2 id="en-third-parties">Third-party data and payments</h2>
+        <p>
+          Albu does not store complete credit card details. Once payments are
+          implemented, transactions will be processed by Google Play in accordance
+          with the platform's applicable terms and policies.
+        </p>
+      </section>
+
+      <section aria-labelledby="en-contact">
+        <h2 id="en-contact">Need help?</h2>
+        <p>
+          If you have questions about account deletion or how your data is handled,
+          please contact our team.
+        </p>
+        <div class="contact">
+          <div>
+            <strong>Contact Albu</strong>
+            <p>For questions about privacy and data deletion, email us at albu.contatoalbu@gmail.com.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 Albu. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
